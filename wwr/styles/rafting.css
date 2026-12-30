@@ -243,10 +243,19 @@ nav ul li a.active {
 /* === Trip Call-To-Action === */
 .trip-cta {
   text-align: center;
-  margin: 2rem 0;
+  margin: 2.5rem 0;
+}
+
+.trip-cta h2 {
+  margin-bottom: 0.5rem;
+}
+
+.trip-cta p {
+  margin-bottom: 1.25rem;
 }
 
 .trip-cta a {
+  display: inline-block;
   text-decoration: none;
   padding: 0.8rem 1.5rem;
   background-color: var(--primary-color);
